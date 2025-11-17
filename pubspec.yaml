@@ -1,0 +1,130 @@
+name: aidkriya_walker
+description: A peer-to-peer walking companion marketplace app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Theming
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  lottie: ^3.0.0
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Dependency Injection
+  get_it: ^7.6.4
+  injectable: ^2.3.2
+  
+  # Navigation
+  go_router: ^13.0.0
+  
+  # Backend & API
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.14.0
+  firebase_storage: ^11.6.0
+  firebase_messaging: ^14.7.10
+  
+  # HTTP & API Calls
+  dio: ^5.4.0
+  retrofit: ^4.0.3
+  json_annotation: ^4.8.1
+  
+  # Location & Maps
+  google_maps_flutter: ^2.5.3
+  geolocator: ^11.0.0
+  geocoding: ^2.1.1
+  location: ^5.0.3
+  
+  # Payment
+  razorpay_flutter: ^1.3.6
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Utilities
+  intl: ^0.19.0
+  url_launcher: ^6.2.2
+  image_picker: ^1.0.7
+  permission_handler: ^11.1.0
+  connectivity_plus: ^5.0.2
+  package_info_plus: ^5.0.1
+  
+  # Notifications
+  flutter_local_notifications: ^16.3.0
+  
+  # Image Processing
+  image_cropper: ^5.0.1
+  
+  # Security
+  flutter_secure_storage: ^9.0.0
+  
+  # Utilities
+  equatable: ^2.0.5
+  dartz: ^0.10.1
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  
+  # Code Generation
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  retrofit_generator: ^8.0.6
+  hive_generator: ^2.0.1
+  injectable_generator: ^2.4.1
+  
+  # Testing
+  mockito: ^5.4.4
+  bloc_test: ^9.1.5
+  
+  # Icons & Splash
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.9
+
+# Flutter Launcher Icons Configuration
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icons/app_icon.png"
+  adaptive_icon_background: "#2E7D32"
+  adaptive_icon_foreground: "assets/icons/app_icon_foreground.png"
+
+# Flutter Native Splash Configuration
+flutter_native_splash:
+  color: "#2E7D32"
+  image: assets/images/splash_logo.png
+  android: true
+  ios: false
+  android_12:
+    color: "#2E7D32"
+    image: assets/images/splash_logo.png
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/images/onboarding/
+    - assets/images/icons/
+    - assets/animations/
+    - assets/icons/
+  
+  fonts:
+    - family: CustomIcon
+      fonts:
+        - asset: assets/fonts/CustomIcon.ttf
